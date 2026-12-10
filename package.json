@@ -74,7 +74,9 @@
 	"pnpm": {
 		"overrides": {
 			"@types/react": "19.1.1",
-			"@types/react-dom": "19.1.2"
+			"@types/react-dom": "19.1.2",
+			"lodash@4": "4.18.1",
+			"spawndamnit@2>cross-spawn": "6.0.7"
 		}
 	}
 }
